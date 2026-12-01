@@ -1,7 +1,7 @@
 // Tout ce qui n'est pas du texte traduit se change ici.
 // Adresse publique du site : si vous changez de domaine, modifiez seulement cette ligne
 // (puis public/robots.txt et public/sitemap.xml).
-export const siteUrl = 'https://yemi-seven.vercel.app'
+export const siteUrl = 'https://farounoufous.vercel.app'
 export const siteName = 'FAROU Noufous'
 
 export const profile = {
