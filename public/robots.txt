@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yemi-seven.vercel.app/sitemap.xml

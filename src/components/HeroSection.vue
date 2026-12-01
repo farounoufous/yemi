@@ -9,7 +9,7 @@ const { t } = useI18n()
   <section id="home" class="hero">
     <div class="hero-in">
       <span class="badge-loc"><Icon name="pin" :size="14" />{{ t('hero.location') }}</span>
-      <h1>{{ t('hero.title') }}</h1>
+      <h1><span class="sr-only">{{ t('nav.logo') }} – </span>{{ t('hero.title') }}</h1>
       <p class="hero-desc">{{ t('hero.desc') }}</p>
       <div class="row">
         <router-link class="btn btn-dark" :to="{ name: 'home', hash: '#projects' }">{{ t('hero.work') }}<Icon name="arrow" :size="18" /></router-link>

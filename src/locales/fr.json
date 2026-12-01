@@ -1,5 +1,5 @@
 {
-  "nav": { "logo": "Portfolio", "about": "À Propos", "skills": "Compétences", "projects": "Projets", "contact": "Contact", "cv": "Télécharger CV" },
+  "nav": { "logo": "FAROU Noufous", "about": "À Propos", "skills": "Compétences", "projects": "Projets", "contact": "Contact", "cv": "Télécharger CV" },
   "hero": {
     "location": "Cotonou, Benin",
     "title": "Développeuse",
@@ -9,7 +9,7 @@
   },
   "about": {
     "title": "À Propos de Moi", "role": "Développeuse", "status": "Ouverte aux collaborations et aux projets",
-    "portfolio": "Portfolio",
+    "portfolio": "FAROU Noufous",
     "text": "Ici vous rencontrerez une développeuse qui aime profondément ce qu’elle fait. Pour moi, notre secteur est un terrain de jeu qui bouge sans cesse : c’est pourquoi je cherche toujours à apprendre et à me dépasser. Au-delà des lignes de code, vous découvrirez une personne entière, calme, guidée par une curiosité insatiable et une envie profonde de bien faire. Au quotidien, j’aborde la tech avec beaucoup de rigueur et d’autonomie, mais ce que j’aime par-dessus tout, c’est ce sentiment de liberté quand je crée une application robuste à partir d’une simple idée. Cette étincelle, c’est la même qui m’anime lorsque je me lance dans l’aventure de l’entrepreneuriat ou que je cherche à me dépasser en perfectionnant mon anglais. Et pour nourrir toute cette énergie, je m’évade régulièrement dans l’univers vibrant de la musique, principalement de la K-pop, une culture dont la créativité m’inspire bien plus souvent qu’on ne le croit.",
     "location": "Localisation", "locationValue": "Cotonou, Benin", "email": "E-mail", "phone": "Téléphone"
   },
@@ -24,6 +24,10 @@
       "clearway": { "title": "Signalement de voies bloquées", "desc": "PWA citoyenne qui permet aux habitants du Bénin de signaler et de confirmer les routes bloquées." }
     }
   },
+  "seo": {
+    "title": "FAROU Noufous – Développeuse Full Stack à Cotonou, Bénin",
+    "description": "FAROU Noufous, développeuse Full Stack à Cotonou (Bénin) : sites et applications web et mobiles avec Vue.js, React et Node.js. Découvrez mes projets."
+  },
   "devices": { "desktop": "Ordinateur de bureau", "mobile": "Mobile" },
   "contact": {
     "badge": "Contact", "title": "Entrez en Contact", "subtitle": "Vous avez un projet en tête ? Travaillons ensemble pour créer quelque chose d’incroyable.",
@@ -34,7 +38,7 @@
     "tagline": "Développeuse Full Stack. Je transforme vos idées en applications fiables et élégantes.",
     "nav": "Navigation",
     "contact": "Contact",
-    "rights": "© {year} Yemi. Tous droits réservés.",
+    "rights": "© {year} FAROU Noufous. Tous droits réservés.",
     "top": "Retour en haut"
   }
 }

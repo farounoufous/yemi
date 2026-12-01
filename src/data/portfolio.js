@@ -1,8 +1,13 @@
 // Tout ce qui n'est pas du texte traduit se change ici.
+// Adresse publique du site : si vous changez de domaine, modifiez seulement cette ligne
+// (puis public/robots.txt et public/sitemap.xml).
+export const siteUrl = 'https://yemi-seven.vercel.app'
+export const siteName = 'FAROU Noufous'
+
 export const profile = {
   email: 'noufousyemi@gmail.com',
   phone: '00229 0140438352',
-  cv: 'public/CV_Farou_Noufous.pdf', // déposez votre CV dans public/cv.pdf
+  cv: '/CV_Farou_Noufous.pdf', // le fichier est dans public/ ; en ligne, il est servi à la racine du site
   links: { github: 'https://github.com/farounoufous/', linkedin: 'https://www.linkedin.com/in/farou-noufous-07a6a8367/' }
 }
 
@@ -23,7 +28,7 @@ export const skills = [
 // Sans image, des visuels de remplacement s'affichent. Textes : src/locales/*.json
 export const projects = [
   { id: 'wifidrop', tags: ['Vue.js', 'Node.js'], colors: ['#e3e7ff', '#f7e1ea'], images: [ { src: '/projects/wifidrop.png', device: 'desktop' } ], links: [{ label: 'Démo', url: 'https://wifidrop-ysln.onrender.com/' }] },
-  { id: 'subline', tags: ['Vue', 'Node.js', 'Socket.IO'], colors: ['#f1e8ff', '#e3e7ff'], images: [{ src: '/projects/subline.png', device: 'desktop' }], links: [{ label: 'Démo', url: 'https://subline-65gp-63upjgdy4-yemi13074.vercel.app/' }] },
+  { id: 'subline', tags: ['Vue', 'Node.js', 'Socket.IO'], colors: ['#f1e8ff', '#e3e7ff'], images: [{ src: '/projects/subline.png', device: 'desktop' }], links: [{ label: 'Démo', url: 'https://subline-65gp.vercel.app/' }] },
   { id: 'modulive', tags: ['React Native', 'NodeJs', 'Socket.IO', 'MongoDB'], colors: ['#dfe6ff', '#efe5fa'], images: [{ src: '/projects/modulive.png', device: 'desktop' }], links: [{ label: 'Démo', url: 'https://modulive.vercel.app/' }] },
   { id: 'codeduel', tags: ['ReactJs', 'NodeJS', 'Python', 'MongoDB'], colors: ['#f7e1ea', '#e8ecff'], images: [{ src: '/projects/codeduel.png', device: 'desktop' }], links: [{ label: 'Démo', url: 'https://codebyduel.netlify.app/' }] },
   { id: 'clearway', tags: ['ReactJs', 'NodeJS', 'Python', 'MongoDB'], colors: ['#f7e1ea', '#e8ecff'], images: [{ src: '/projects/clearway.png', device: 'mobile' }], links: [{ label: 'Démo', url: 'https://clearway-phi.vercel.app/' }] },

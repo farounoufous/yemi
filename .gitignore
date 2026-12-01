@@ -1,24 +1,13 @@
-# Dépendances
 node_modules
-
-# Build
 dist
 dist-ssr
-
-# Vercel
 .vercel
-
-# Variables d'environnement (mots de passe, clés)
 .env
 .env.*
 !.env.example
-
-# Journaux
 logs
 *.log
 npm-debug.log*
-
-# Éditeurs et système
 .vscode/*
 !.vscode/extensions.json
 .idea

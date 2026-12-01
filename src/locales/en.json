@@ -1,5 +1,5 @@
 {
-  "nav": { "logo": "Portfolio", "about ": "About", "skills": "Skills", "projects": "Projects", "contact": "Contact", "cv": "Download CV" },
+  "nav": { "logo": "FAROU Noufous", "about": "About", "skills": "Skills", "projects": "Projects", "contact": "Contact", "cv": "Download CV" },
   "hero": {
     "location": "Cotonou, Benin",
     "title": "Fullstack Dev",
@@ -9,7 +9,7 @@
   },
   "about": {
     "title": "About Me", "role": "Developer", "status": "Open to collaborations and projects",
-    "portfolio": "Portfolio",
+    "portfolio": "FAROU Noufous",
     "text": "Here you will meet a developer who deeply loves what she does. To me, our field is a playground that never stops moving, which is why I am always looking to learn and push myself further. Beyond the lines of code, you will discover a whole person, calm and guided by an insatiable curiosity and a deep desire to do things well. Day to day, I approach tech with a lot of rigor and independence, but what I love most is the feeling of freedom when I build a robust application from a simple idea. That same spark drives me when I venture into entrepreneurship or work on improving my English. And to fuel all this energy, I regularly escape into the vibrant world of music, mainly K-pop, a culture whose creativity inspires me far more often than people might think.",
     "location": "Location", "locationValue": "Cotonou, Benin", "email": "Email", "phone": "Phone"
   },
@@ -23,6 +23,10 @@
       "ai": { "title": "Smart Platform", "desc": "Project description to replace. Present the context, your role and the result." }
     }
   },
+  "seo": {
+    "title": "FAROU Noufous – Full Stack Developer in Cotonou, Benin",
+    "description": "FAROU Noufous, Full Stack developer in Cotonou (Benin): websites and mobile apps built with Vue.js, React and Node.js. See my projects."
+  },
   "devices": { "desktop": "Desktop", "mobile": "Mobile" },
   "contact": {
     "badge": "Contact", "title": "Get in Touch", "subtitle": "Have a project in mind? Let’s work together to build something amazing.",
@@ -33,7 +37,7 @@
     "tagline": "Full Stack developer. I turn your ideas into reliable, elegant applications.",
     "nav": "Navigation",
     "contact": "Contact",
-    "rights": "© {year} Yemi. All rights reserved.",
+    "rights": "© {year} FAROU Noufous. All rights reserved.",
     "top": "Back to top"
   }
 }
