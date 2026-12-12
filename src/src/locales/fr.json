@@ -10,8 +10,7 @@
   "about": {
     "title": "À Propos de Moi", "role": "Développeuse", "status": "Ouverte aux collaborations et aux projets",
     "portfolio": "Portfolio",
-    "text": "Ici, vous rencontrerez une développeuse passionnée par son métier. Pour moi, la tech est un terrain de jeu en constante évolution, ce qui me pousse à apprendre et à me dépasser au quotidien. Au-delà du code, je suis une personne calme et entière, animée par une grande curiosité et l’envie de bien faire.\n\nJ’aborde mes projets avec rigueur et autonomie, mais ce que je préfère par-dessus tout, c’est la liberté de donner vie à une idée en créant une application solide. Et pour nourrir cette créativité et garder mon énergie, je me plonge régulièrement dans l’univers de la musique, une source d’inspiration bien plus présente dans mon travail qu’on ne pourrait l’imaginer."
-,
+    "text": "Ici, vous rencontrerez une développeuse passionnée par son métier. Pour moi, la tech est un terrain de jeu en constante évolution, ce qui me pousse à apprendre et à me dépasser au quotidien. Au-delà du code, je suis une personne calme et entière, animée par une grande curiosité et l'envie de bien faire.\n\nJ'aborde mes projets avec rigueur et autonomie, mais ce que je préfère par-dessus tout, c'est la liberté de donner vie à une idée en créant une application solide. Et pour nourrir cette créativité et garder mon énergie, je me plonge régulièrement dans l'univers de la musique, une source d'inspiration bien plus présente dans mon travail qu'on ne pourrait l'imaginer.",
     "location": "Localisation", "locationValue": "Cotonou, Benin", "email": "E-mail", "phone": "Téléphone"
   },
   "skills": { "title": "Compétences et Expertise", "tech": "Technologies", "advanced": "Avancé", "intermediate": "Intermédiaire" },
