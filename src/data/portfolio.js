@@ -11,27 +11,24 @@ export const profile = {
   links: { github: 'https://github.com/farounoufous/', linkedin: 'https://www.linkedin.com/in/farou-noufous-07a6a8367/' }
 }
 
-// level : 'advanced' (83 %) ou 'intermediate' (67 %)
-export const skills = [
-  { name: 'React JS', level: 'advanced' },
-  { name: 'React Native', level: 'advanced' },
-  { name: 'Node.js', level: 'intermediate' },
-  { name: 'Python', level: 'intermediate' },
-  { name: 'MySQL', level: 'intermediate' },
-  { name: 'Laravel', level: 'intermediate' },
-  { name: 'Angular', level: 'intermediate' },
-  { name: 'Vue.js', level: 'advanced' }
+// Compétences regroupées par domaine (les titres des groupes sont dans src/locales/*.json)
+export const skillGroups = [
+  { id: 'frontend', items: ['Vue.js', 'React JS', 'Angular'] },
+  { id: 'backend', items: ['Node.js', 'Python', 'Laravel', 'MySQL', 'MongoDB'] },
+  { id: 'mobile', items: ['React Native', 'Git & GitHub', 'Vercel'] }
 ]
 
-// images : déposez vos captures dans public/projects/ puis listez-les
-// ex. { src: '/projects/boutique-1.png', device: 'desktop' } (device : 'desktop' ou 'mobile')
-// Sans image, des visuels de remplacement s'affichent. Textes : src/locales/*.json
+// Pour chaque projet :
+//   demo  = lien de la démo en ligne
+//   code  = lien du dépôt GitHub du projet (ex. 'https://github.com/farounoufous/nom-du-depot')
+//   video = lien d'une courte vidéo de présentation (YouTube, Loom...)
+// Un lien laissé vide ('') n'est pas affiché. Captures : public/projects/ puis images: [...]
 export const projects = [
-  { id: 'wifidrop', tags: ['Vue.js', 'Node.js'], colors: ['#e3e7ff', '#f7e1ea'], images: [ { src: '/projects/wifidrop.png', device: 'desktop' } ], links: [{ label: 'Démo', url: 'https://wifidrop-ysln.onrender.com/' }] },
-  { id: 'subline', tags: ['Vue', 'Node.js', 'Socket.IO'], colors: ['#f1e8ff', '#e3e7ff'], images: [{ src: '/projects/subline.png', device: 'desktop' }], links: [{ label: 'Démo', url: 'https://subline-65gp.vercel.app/' }] },
-  { id: 'modulive', tags: ['React Native', 'NodeJs', 'Socket.IO', 'MongoDB'], colors: ['#dfe6ff', '#efe5fa'], images: [{ src: '/projects/modulive.png', device: 'desktop' }], links: [{ label: 'Démo', url: 'https://modulive.vercel.app/' }] },
-  { id: 'codeduel', tags: ['ReactJs', 'NodeJS', 'Python', 'MongoDB'], colors: ['#f7e1ea', '#e8ecff'], images: [{ src: '/projects/codeduel.png', device: 'desktop' }], links: [{ label: 'Démo', url: 'https://codebyduel.netlify.app/' }] },
-  { id: 'clearway', tags: ['ReactJs', 'NodeJS', 'Python', 'MongoDB'], colors: ['#f7e1ea', '#e8ecff'], images: [{ src: '/projects/clearway.png', device: 'mobile' }], links: [{ label: 'Démo', url: 'https://clearway-phi.vercel.app/' }] },
+  { id: 'wifidrop', tags: ['Vue.js', 'Node.js'], colors: ['#e3e7ff', '#f7e1ea'], images: [{ src: '/projects/wifidrop.png', device: 'desktop' }], demo: 'https://wifidrop-ysln.onrender.com/', code: '', video: '' },
+  { id: 'subline', tags: ['Vue', 'Node.js', 'Socket.IO'], colors: ['#f1e8ff', '#e3e7ff'], images: [{ src: '/projects/subline.png', device: 'desktop' }], demo: 'https://subline-65gp.vercel.app/', code: '', video: '' },
+  { id: 'modulive', tags: ['React Native', 'NodeJs', 'Socket.IO', 'MongoDB'], colors: ['#dfe6ff', '#efe5fa'], images: [{ src: '/projects/modulive.png', device: 'desktop' }], demo: 'https://modulive.vercel.app/', code: '', video: '' },
+  { id: 'codeduel', tags: ['ReactJs', 'NodeJS', 'Python', 'MongoDB'], colors: ['#f7e1ea', '#e8ecff'], images: [{ src: '/projects/codeduel.png', device: 'desktop' }], demo: 'https://codebyduel.netlify.app/', code: '', video: '' },
+  { id: 'clearway', tags: ['ReactJs', 'NodeJS', 'Python', 'MongoDB'], colors: ['#f7e1ea', '#e8ecff'], images: [{ src: '/projects/clearway.png', device: 'mobile' }], demo: 'https://clearway-phi.vercel.app/', code: '', video: '' }
 ]
 
 export const slidesOf = (p) =>

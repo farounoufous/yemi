@@ -11,6 +11,11 @@ const router = useRouter()
 const { t } = useI18n()
 const slides = slidesOf(props.project)
 const idx = ref(0)
+const links = [
+  { key: 'demo', icon: 'globe', label: 'projects.linkDemo' },
+  { key: 'code', icon: 'github', label: 'projects.linkCode' },
+  { key: 'video', icon: 'play', label: 'projects.linkVideo' }
+].filter((l) => props.project[l.key])
 const title = () => t(`projects.items.${props.project.id}.title`)
 const close = () => router.push({ name: 'home', hash: '#projects' })
 const onKey = (e) => e.key === 'Escape' && close()
@@ -41,10 +46,10 @@ onUnmounted(() => { document.body.style.overflow = ''; window.removeEventListene
         <p class="muted">{{ t(`projects.items.${project.id}.desc`) }}</p>
         <h3>{{ t('projects.tech') }}</h3>
         <div class="tags"><span v-for="tag in project.tags" :key="tag" class="tag grey">{{ tag }}</span></div>
-        <template v-if="project.links.length">
+        <template v-if="links.length">
           <h3>{{ t('projects.links') }}</h3>
           <div class="tags">
-            <a v-for="l in project.links" :key="l.label" class="pill sm" :href="l.url" target="_blank" rel="noopener"><Icon name="link" :size="16" />{{ l.label }}</a>
+            <a v-for="l in links" :key="l.key" class="pill sm" :href="project[l.key]" target="_blank" rel="noopener"><Icon :name="l.icon" :size="16" />{{ t(l.label) }}</a>
           </div>
         </template>
       </div>

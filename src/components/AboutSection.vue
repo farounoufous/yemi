@@ -18,7 +18,10 @@ const { t } = useI18n()
           <a class="pill sm" :href="profile.links.linkedin" target="_blank" rel="noopener"><Icon name="linkedin" :size="16" />LinkedIn</a>
         </div>
       </div>
-      <div class="card text-card"><p>{{ t('about.text') }}</p></div>
+      <div class="card text-card">
+        <p>{{ t('about.p1') }}</p>
+        <p>{{ t('about.p2') }}</p>
+      </div>
       <div class="info-grid">
         <div class="card info">
           <span class="ico"><Icon name="pin" :size="26" /></span>
