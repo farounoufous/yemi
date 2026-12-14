@@ -57,11 +57,16 @@ useHead({
             name: siteName,
             alternateName: ['Farou Noufous', 'Noufous Farou'],
             jobTitle: 'Développeuse Full Stack',
-            description: 'Développeuse Full Stack à Cotonou, Bénin (Vue.js, React, Node.js).',
+            description: 'Développeuse Full Stack web et mobile basée à Cotonou, Bénin, spécialisée en Vue.js, React, React Native, Node.js et Laravel.',
             url: siteUrl + '/',
             image,
             address: { '@type': 'PostalAddress', addressLocality: 'Cotonou', addressCountry: 'BJ' },
-            knowsAbout: ['Vue.js', 'React', 'React Native', 'Node.js', 'Python', 'Laravel', 'Angular', 'MySQL'],
+            alumniOf: {
+              '@type': 'EducationalOrganization',
+              name: 'Institut de Formation et de Recherche en Informatique (IFRI), Université d’Abomey-Calavi',
+              url: 'https://ifri-uac.bj'
+            },
+            knowsAbout: ['Développement web Full Stack', 'Développement mobile', 'Vue.js', 'React', 'React Native', 'Node.js', 'Laravel', 'Python', 'MySQL', 'Progressive Web Apps', 'WebAssembly'],
             sameAs: [profile.links.github, profile.links.linkedin]
           },
           {

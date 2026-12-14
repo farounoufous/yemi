@@ -1,43 +1,103 @@
 {
-  "nav": { "logo": "FAROU Noufous", "about": "About", "skills": "Skills", "projects": "Projects", "contact": "Contact", "cv": "Download CV" },
+  "nav": {
+    "logo": "FAROU Noufous",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "contact": "Contact",
+    "cv": "Download CV"
+  },
   "hero": {
     "location": "Cotonou, Benin",
     "title": "Fullstack Dev",
     "desc": "Full Stack developer with solid experience designing and building web and mobile applications.",
-    "work": "See My Projects", "contact": "Contact Me", "cv": "Download CV",
-    "github": "GitHub", "linkedin": "LinkedIn"
+    "work": "See My Projects",
+    "contact": "Contact Me",
+    "cv": "Download CV",
+    "github": "GitHub",
+    "linkedin": "LinkedIn"
   },
   "about": {
-    "title": "About Me", "role": "Developer", "status": "Open to collaborations and projects",
-    "portfolio": "Portfolio",
-    "text": "Here you will meet a developer who deeply loves what she does. To me, our field is a playground that never stops moving, which is why I am always looking to learn and push myself further. Beyond the lines of code, you will discover a whole person, calm and guided by an insatiable curiosity and a deep desire to do things well. Day to day, I approach tech with a lot of rigor and independence, but what I love most is the feeling of freedom when I build a robust application from a simple idea. That same spark drives me when I venture into entrepreneurship or work on improving my English. And to fuel all this energy, I regularly escape into the vibrant world of music, mainly K-pop, a culture whose creativity inspires me far more often than people might think.",
-    "location": "Location", "locationValue": "Cotonou, Benin", "email": "Email", "phone": "Phone"
+    "title": "About Me",
+    "role": "Developer",
+    "status": "Open to collaborations and projects",
+    "portfolio": "FAROU Noufous",
+    "location": "Location",
+    "locationValue": "Cotonou, Benin",
+    "email": "Email",
+    "phone": "Phone",
+    "p1": "As a Full Stack developer, I turn a simple idea into a robust application, from design to deployment. I approach tech with rigor and independence, and I keep learning in a field that moves fast.",
+    "p2": "Calm and curious, I also have an entrepreneurial mindset and like to push myself, including by improving my English. To recharge, I listen to music, mostly K-pop, whose creativity inspires me."
   },
-  "skills": { "title": "Skills and Expertise", "tech": "Technologies", "advanced": "Advanced", "intermediate": "Intermediate" },
-  "projects": {
-    "title": "Featured Projects", "more": "+{n} more", "details": "View Details", "tech": "Technologies", "links": "Links", "close": "Close",
-    "items": {
-      "shop": { "title": "Online Store", "desc": "Project description to replace. Present the context, your role and the result." },
-      "school": { "title": "School Platform", "desc": "Project description to replace. Present the context, your role and the result." },
-      "stock": { "title": "Stock & Sales Management", "desc": "Project description to replace. Present the context, your role and the result." },
-      "ai": { "title": "Smart Platform", "desc": "Project description to replace. Present the context, your role and the result." }
+  "skills": {
+    "title": "Skills and Expertise",
+    "groups": {
+      "frontend": "Frontend",
+      "backend": "Backend & Databases",
+      "mobile": "Mobile & Tools"
     }
   },
+  "projects": {
+    "title": "Selected Projects",
+    "more": "+{n} more",
+    "details": "View Details",
+    "tech": "Technologies",
+    "links": "Links",
+    "close": "Close",
+    "items": {
+      "wifidrop": {
+        "title": "File Sharing",
+        "desc": "Transfers large files from one device to another over wifi, without using mobile data: a simple alternative to online sharing services."
+      },
+      "subline": {
+        "title": "Subtitling Platform",
+        "desc": "100% client-side audio processing with Whisper (WebAssembly), removing any server cost and keeping videos private. Subtitles are generated offline, with .srt and .vtt export."
+      },
+      "modulive": {
+        "title": "E-commerce Website",
+        "desc": "Online furniture store built with Vue.js: a responsive interface that works on every screen and guides visitors all the way to checkout."
+      },
+      "codeduel": {
+        "title": "Interactive Game",
+        "desc": "Interactive online quiz game: React for a responsive interface, Node.js and MongoDB to manage games and player data."
+      },
+      "clearway": {
+        "title": "Blocked Roads Reporting",
+        "desc": "Citizen PWA, installable on the phone, that lets residents of Benin report and confirm blocked roads so everyone can avoid impassable routes."
+      }
+    },
+    "linkDemo": "Live demo",
+    "linkCode": "Source code",
+    "linkVideo": "Presentation video"
+  },
   "seo": {
-    "title": "Farou Noufous – Full Stack Developer in Cotonou, Benin",
-    "description": "Portfolio of Farou Noufous, Full Stack developer in Cotonou (Benin): web and mobile apps built with Vue.js, React and Node.js. See my projects and get in touch."
+    "title": "FAROU Noufous – Full Stack Developer in Cotonou, Benin",
+    "description": "FAROU Noufous, Full Stack developer in Cotonou (Benin): websites and mobile apps built with Vue.js, React and Node.js. See my projects."
   },
-  "devices": { "desktop": "Desktop", "mobile": "Mobile" },
+  "devices": {
+    "desktop": "Desktop",
+    "mobile": "Mobile"
+  },
   "contact": {
-    "badge": "Contact", "title": "Get in Touch", "subtitle": "Have a project in mind? Let’s work together to build something amazing.",
-    "name": "Name", "namePh": "Your name", "email": "Email", "phone": "Phone", "phonePh": "Your phone number",
-    "subject": "Subject", "subjectPh": "What is it about?", "message": "Message", "messagePh": "Your message...", "send": "Send message"
+    "badge": "Contact",
+    "title": "Get in Touch",
+    "subtitle": "Have a project in mind? Let’s work together to build something amazing.",
+    "name": "Name",
+    "namePh": "Your name",
+    "email": "Email",
+    "phone": "Phone",
+    "phonePh": "Your phone number",
+    "subject": "Subject",
+    "subjectPh": "What is it about?",
+    "message": "Message",
+    "messagePh": "Your message...",
+    "send": "Send message"
   },
-    "footer": {
+  "footer": {
     "tagline": "Full Stack developer. I turn your ideas into reliable, elegant applications.",
     "nav": "Navigation",
     "contact": "Contact",
-    "rights": "© {year} Yemi. All rights reserved.",
+    "rights": "© {year} FAROU Noufous. All rights reserved.",
     "top": "Back to top"
   }
 }

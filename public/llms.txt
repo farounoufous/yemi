@@ -1,0 +1,31 @@
+# FAROU Noufous
+
+> Développeuse Full Stack web et mobile basée à Cotonou (Bénin), spécialisée en Vue.js, React, React Native, Node.js et Laravel. Elle conçoit des applications web et mobiles, de l’idée à la mise en ligne.
+
+En fin de Licence en Génie Logiciel à l’IFRI (Institut de Formation et de Recherche en Informatique, Université d’Abomey-Calavi), elle réalise des applications adaptées aux réalités locales et internationales : outils hors-ligne, traitement audio par IA exécuté dans le navigateur (WebAssembly) et application citoyenne (PWA). Ouverte aux stages, aux emplois et aux collaborations techniques.
+
+Full Stack developer based in Cotonou, Benin (Vue.js, React, React Native, Node.js, Laravel). Open to internships, jobs and technical collaborations. Bilingual French / English portfolio.
+
+## Projets
+
+- [Partage de fichiers (WifiDrop)](https://wifidrop-ysln.onrender.com/): transfert de fichiers lourds d’un appareil à un autre via le wifi, sans consommer de données mobiles (Vue.js, Node.js)
+- [Plateforme de sous-titrage (Subline)](https://subline-65gp.vercel.app/): sous-titres générés pour des vidéos locales avec Whisper exécuté dans le navigateur (WebAssembly), hors-ligne, export .srt et .vtt (Vue.js, Node.js, Socket.IO)
+- [Signalement de voies bloquées (ClearWay)](https://clearway-phi.vercel.app/): PWA citoyenne qui permet aux habitants du Bénin de signaler et de confirmer les routes bloquées (React.js, Node.js, Python, MongoDB)
+- [Site e-commerce (Modulive)](https://modulive.vercel.app/): boutique en ligne de meubles construite avec Vue.js
+- [Jeu interactif (CodeDuel)](https://codebyduel.netlify.app/): jeu de quiz interactif en ligne (React.js, Node.js, Python, MongoDB)
+
+## Compétences
+
+- Frontend et mobile : Vue.js, React.js, React Native, Angular, Progressive Web Apps (PWA)
+- Backend et bases de données : Node.js, Laravel (PHP), Python, MySQL, MongoDB, Socket.IO
+- Outils : Git, GitHub, Vercel
+- Spécialité : traitement IA côté client (Whisper, WebAssembly)
+
+## Profils et contact
+
+- [Portfolio en ligne](https://farounoufous.vercel.app/): présentation, compétences, projets
+- [CV (PDF)](https://farounoufous.vercel.app/CV_Farou_Noufous.pdf): parcours et compétences
+- [LinkedIn](https://www.linkedin.com/in/farou-noufous-07a6a8367/): profil professionnel
+- [GitHub](https://github.com/farounoufous/): code des projets
+- [Formulaire de contact](https://farounoufous.vercel.app/#contact): écrire à FAROU Noufous
+- Localisation : Cotonou, Bénin

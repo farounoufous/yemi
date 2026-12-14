@@ -80,13 +80,6 @@ button { font: inherit; cursor: pointer; border: 0; background: none; color: inh
 .info.wide { margin-bottom: 24px; padding: 32px 20px; }
 @media (max-width: 800px) { .info-grid { grid-template-columns: 1fr; } .text-card { padding: 24px; } }
 
-/* Competences */
-.skills-group { color: var(--blue); font-size: 1.5rem; margin-bottom: 24px; }
-.skill { margin-bottom: 24px; }
-.skill-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px; font-size: 1.1rem; font-weight: 500; }
-.skill-head small { color: var(--muted); font-size: .85rem; }
-.bar { height: 8px; border-radius: 99px; background: #f3f2fa; overflow: hidden; }
-.bar i { display: block; height: 100%; border-radius: 99px; background: linear-gradient(90deg, var(--blue), var(--mauve)); }
 
 /* Projets */
 .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; align-items: start; }
@@ -143,3 +136,16 @@ button { font: inherit; cursor: pointer; border: 0; background: none; color: inh
 .f-top svg { transform: rotate(-90deg); }
 .f-top:hover { border-color: var(--mauve); background: var(--tint); color: var(--blue); }
 @media (max-width: 800px) { .footer-in { grid-template-columns: 1fr; gap: 32px; } }
+/* Texte lu par les moteurs de recherche et les lecteurs d'écran, invisible à l'écran */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+
+/* Compétences par domaine */
+.skill-groups { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.skill-card { padding: 28px; display: grid; gap: 18px; align-content: start; transition: .25s; }
+.skill-card:hover { box-shadow: var(--shadow); border-color: #e1d9f7; }
+.skill-card h3 { color: var(--blue); font-size: 1.2rem; }
+@media (max-width: 800px) { .skill-groups { grid-template-columns: 1fr; } }
+
+/* À propos : deux paragraphes courts */
+.text-card p + p { margin-top: 18px; }
+.text-card p:first-child { color: var(--ink); font-weight: 500; }

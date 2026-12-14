@@ -1,18 +1,18 @@
 <script setup>
 import { useI18n } from 'vue-i18n'
-import { skills } from '../data/portfolio'
+import { skillGroups } from '../data/portfolio'
 const { t } = useI18n()
-const pct = { advanced: 83, intermediate: 67 }
 </script>
 
 <template>
   <section id="skills" class="section">
     <div class="container narrow">
       <h2 class="section-title">{{ t('skills.title') }}</h2>
-      <h3 class="skills-group">{{ t('skills.tech') }}</h3>
-      <div v-for="s in skills" :key="s.name" class="skill">
-        <div class="skill-head"><span>{{ s.name }}</span><small>{{ t('skills.' + s.level) }}</small></div>
-        <div class="bar"><i :style="{ width: pct[s.level] + '%' }"></i></div>
+      <div class="skill-groups">
+        <div v-for="g in skillGroups" :key="g.id" class="card skill-card">
+          <h3>{{ t('skills.groups.' + g.id) }}</h3>
+          <div class="tags"><span v-for="s in g.items" :key="s" class="tag">{{ s }}</span></div>
+        </div>
       </div>
     </div>
   </section>
