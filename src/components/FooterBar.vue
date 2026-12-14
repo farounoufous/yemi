@@ -1,11 +1,14 @@
 <script setup>
 import { useI18n } from 'vue-i18n'
 import Icon from './Icon.vue'
+import ContactValue from './ContactValue.vue'
+import { getEmail } from '../composables/contact'
 import { profile } from '../data/portfolio'
 
 const { t } = useI18n()
 const links = ['about', 'skills', 'projects', 'contact']
 const year = new Date().getFullYear()
+const writeEmail = () => { window.location.href = 'mailto:' + getEmail() }
 </script>
 
 <template>
@@ -17,19 +20,19 @@ const year = new Date().getFullYear()
         <div class="f-social">
           <a class="f-ico" :href="profile.links.github" target="_blank" rel="noopener" aria-label="GitHub"><Icon name="github" :size="18" /></a>
           <a class="f-ico" :href="profile.links.linkedin" target="_blank" rel="noopener" aria-label="LinkedIn"><Icon name="linkedin" :size="18" /></a>
-          <a class="f-ico" :href="'mailto:' + profile.email" aria-label="E-mail"><Icon name="mail" :size="18" /></a>
+          <button type="button" class="f-ico" :aria-label="t('contact.writeEmail')" @click="writeEmail"><Icon name="mail" :size="18" /></button>
         </div>
       </div>
 
-      <nav class="f-col">
-        <h4>{{ t('footer.nav') }}</h4>
+      <nav class="f-col" :aria-label="t('footer.nav')">
+        <h3>{{ t('footer.nav') }}</h3>
         <router-link v-for="l in links" :key="l" :to="{ name: 'home', hash: '#' + l }">{{ t('nav.' + l) }}</router-link>
       </nav>
 
       <div class="f-col">
-        <h4>{{ t('footer.contact') }}</h4>
-        <a :href="'mailto:' + profile.email">{{ profile.email }}</a>
-        <a :href="'tel:' + profile.phone.replace(/\s/g, '')">{{ profile.phone }}</a>
+        <h3>{{ t('footer.contact') }}</h3>
+        <ContactValue kind="email" compact />
+        <ContactValue kind="phone" compact />
         <span>{{ t('about.locationValue') }}</span>
       </div>
     </div>

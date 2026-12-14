@@ -66,7 +66,7 @@ useHead({
               name: 'Institut de Formation et de Recherche en Informatique (IFRI), Université d’Abomey-Calavi',
               url: 'https://ifri-uac.bj'
             },
-            knowsAbout: ['Développement web Full Stack', 'Développement mobile', 'Vue.js', 'React', 'React Native', 'Node.js', 'Laravel', 'Python', 'MySQL', 'Progressive Web Apps', 'WebAssembly'],
+            knowsAbout: ['Développement web Full Stack', 'Développement mobile', 'Vue.js', 'React', 'React Native', 'Angular', 'JavaScript', 'Node.js', 'Laravel', 'Python', 'API REST', 'MySQL', 'MongoDB', 'Progressive Web Apps', 'WebAssembly', 'Accessibilité web', 'SEO'],
             sameAs: [profile.links.github, profile.links.linkedin]
           },
           {

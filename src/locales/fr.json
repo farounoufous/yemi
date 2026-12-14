@@ -5,7 +5,11 @@
     "skills": "Compétences",
     "projects": "Projets",
     "contact": "Contact",
-    "cv": "Télécharger CV"
+    "cv": "Télécharger CV",
+    "main": "Navigation principale",
+    "menu": "Ouvrir le menu",
+    "menuClose": "Fermer le menu",
+    "lang": "Changer la langue ({code})"
   },
   "hero": {
     "location": "Cotonou, Benin",
@@ -34,7 +38,23 @@
     "groups": {
       "frontend": "Frontend",
       "backend": "Backend & Bases de données",
-      "mobile": "Mobile & Outils"
+      "mobile": "Mobile & Outils",
+      "ai": "IA & Web moderne",
+      "quality": "Qualité & Bonnes pratiques",
+      "soft": "Langues & Savoir-être"
+    },
+    "items": {
+      "responsive": "Design responsive",
+      "restApi": "API REST",
+      "offline": "Applications hors-ligne",
+      "a11y": "Accessibilité web",
+      "perf": "Performance web",
+      "i18n": "Internationalisation (FR / EN)",
+      "autonomy": "Autonomie",
+      "rigor": "Rigueur",
+      "learning": "Apprentissage continu",
+      "french": "Français",
+      "english": "Anglais"
     }
   },
   "projects": {
@@ -47,28 +67,34 @@
     "items": {
       "wifidrop": {
         "title": "Partage de fichiers",
-        "desc": "Transfert de fichiers lourds d’un appareil à un autre via le wifi, sans consommer de données mobiles : une alternative simple aux services de partage en ligne."
+        "desc": "Transfert de fichiers lourds d’un appareil à un autre via le wifi, sans consommer de données mobiles : une alternative simple aux services de partage en ligne.",
+        "alt": "Capture d’écran de l’application web de partage de fichiers WifiDrop"
       },
       "subline": {
         "title": "Plateforme de sous-titrage",
-        "desc": "Traitement audio 100 % côté client via Whisper (WebAssembly), éliminant tout coût serveur et garantissant la confidentialité des vidéos. Sous-titres générés hors-ligne, avec export .srt et .vtt."
+        "desc": "Traitement audio 100 % côté client via Whisper (WebAssembly), éliminant tout coût serveur et garantissant la confidentialité des vidéos. Sous-titres générés hors-ligne, avec export .srt et .vtt.",
+        "alt": "Capture d’écran de la plateforme de sous-titrage Subline"
       },
       "modulive": {
         "title": "Site e-commerce",
-        "desc": "Boutique en ligne de meubles construite avec Vue.js : une interface réactive et adaptée à tous les écrans pour guider le visiteur jusqu’à l’achat."
+        "desc": "Boutique en ligne de meubles construite avec Vue.js : une interface réactive et adaptée à tous les écrans pour guider le visiteur jusqu’à l’achat.",
+        "alt": "Capture d’écran de la boutique en ligne de meubles Modulive"
       },
       "codeduel": {
         "title": "Jeu interactif",
-        "desc": "Jeu de quiz interactif en ligne : React pour une interface réactive, Node.js et MongoDB pour gérer les parties et les données des joueurs."
+        "desc": "Jeu de quiz interactif en ligne : React pour une interface réactive, Node.js et MongoDB pour gérer les parties et les données des joueurs.",
+        "alt": "Capture d’écran du jeu de quiz interactif CodeDuel"
       },
       "clearway": {
         "title": "Signalement de voies bloquées",
-        "desc": "PWA citoyenne, installable sur le téléphone, qui permet aux habitants du Bénin de signaler et de confirmer les routes bloquées pour éviter les axes impraticables."
+        "desc": "PWA citoyenne, installable sur le téléphone, qui permet aux habitants du Bénin de signaler et de confirmer les routes bloquées pour éviter les axes impraticables.",
+        "alt": "Capture d’écran de la PWA ClearWay de signalement de voies bloquées"
       }
     },
     "linkDemo": "Démo en ligne",
     "linkCode": "Code source",
-    "linkVideo": "Vidéo de présentation"
+    "linkVideo": "Vidéo de présentation",
+    "image": "Image {n}"
   },
   "seo": {
     "title": "FAROU Noufous – Développeuse Full Stack à Cotonou, Bénin",
@@ -91,7 +117,17 @@
     "subjectPh": "De quoi s’agit-il ?",
     "message": "Message",
     "messagePh": "Votre message...",
-    "send": "Envoyer le message"
+    "send": "Envoyer le message",
+    "copyEmail": "Copier l’e-mail",
+    "writeEmail": "Écrire un e-mail",
+    "copyPhone": "Copier le numéro",
+    "call": "Appeler",
+    "copiedEmail": "Adresse copiée !",
+    "copiedPhone": "Numéro copié !",
+    "sending": "Envoi en cours…",
+    "sent": "Merci ! Votre message a bien été envoyé. Je vous répondrai dès que possible.",
+    "mailtoNote": "Votre messagerie s’ouvre avec le message prêt à envoyer. Si rien ne se passe, copiez mon e-mail avec le bouton ci-dessus.",
+    "error": "Le message n’a pas pu être envoyé. Réessayez, ou copiez mon e-mail avec le bouton ci-dessus pour m’écrire directement."
   },
   "footer": {
     "tagline": "Développeuse Full Stack. Je transforme vos idées en applications fiables et élégantes.",

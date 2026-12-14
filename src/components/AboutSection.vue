@@ -2,6 +2,7 @@
 import { useI18n } from 'vue-i18n'
 import Icon from './Icon.vue'
 import Avatar from './Avatar.vue'
+import ContactValue from './ContactValue.vue'
 import { profile } from '../data/portfolio'
 const { t } = useI18n()
 </script>
@@ -25,18 +26,18 @@ const { t } = useI18n()
       <div class="info-grid">
         <div class="card info">
           <span class="ico"><Icon name="pin" :size="26" /></span>
-          <h4>{{ t('about.location') }}</h4>
+          <h3>{{ t('about.location') }}</h3>
           <p class="muted">{{ t('about.locationValue') }}</p>
         </div>
         <div class="card info">
           <span class="ico"><Icon name="mail" :size="26" /></span>
-          <h4>{{ t('about.email') }}</h4>
-          <a :href="'mailto:' + profile.email">{{ profile.email }}</a>
+          <h3>{{ t('about.email') }}</h3>
+          <ContactValue kind="email" />
         </div>
         <div class="card info">
           <span class="ico"><Icon name="phone" :size="26" /></span>
-          <h4>{{ t('about.phone') }}</h4>
-          <a :href="'tel:' + profile.phone.replace(/\s/g, '')">{{ profile.phone }}</a>
+          <h3>{{ t('about.phone') }}</h3>
+          <ContactValue kind="phone" />
         </div>
       </div>
     </div>

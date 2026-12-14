@@ -13,7 +13,7 @@ const { t } = useI18n()
       <div class="grid">
         <router-link v-for="p in projects" :key="p.id" class="card project" :to="{ name: 'project', params: { id: p.id } }">
           <div class="cover">
-            <Shot :project="p" :slide="slidesOf(p)[0]" :title="t(`projects.items.${p.id}.title`)" />
+            <Shot :project="p" :slide="slidesOf(p)[0]" :title="t(`projects.items.${p.id}.title`)" :alt="t(`projects.items.${p.id}.alt`)" />
             <span class="overlay-btn"><Icon name="eye" :size="18" />{{ t('projects.details') }}</span>
           </div>
           <div class="p-body">

@@ -19,15 +19,15 @@ function toggleLang() {
   <header class="nav">
     <div class="nav-in">
       <router-link class="logo" :to="{ name: 'home', hash: '#home' }">{{ t('nav.logo') }}</router-link>
-      <nav :class="['nav-links', { open }]">
+      <nav id="main-nav" :class="['nav-links', { open }]" :aria-label="t('nav.main')">
         <router-link v-for="l in links" :key="l" :to="{ name: 'home', hash: '#' + l }" @click="open = false">
           {{ t('nav.' + l) }}
         </router-link>
         <a class="btn-cv" :href="profile.cv" download><Icon name="download" :size="16" />{{ t('nav.cv') }}</a>
       </nav>
       <div class="nav-tools">
-        <button class="lang" @click="toggleLang"><Icon name="globe" />{{ locale.toUpperCase() }}</button>
-        <button class="burger" :aria-label="open ? 'Fermer' : 'Menu'" @click="open = !open">
+        <button class="lang" :aria-label="t('nav.lang', { code: locale.toUpperCase() })" @click="toggleLang"><Icon name="globe" />{{ locale.toUpperCase() }}</button>
+        <button class="burger" :aria-label="open ? t('nav.menuClose') : t('nav.menu')" :aria-expanded="open" aria-controls="main-nav" @click="open = !open">
           <Icon :name="open ? 'x' : 'menu'" />
         </button>
       </div>

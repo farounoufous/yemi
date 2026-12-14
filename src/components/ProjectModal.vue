@@ -32,14 +32,14 @@ onUnmounted(() => { document.body.style.overflow = ''; window.removeEventListene
           <button class="close" :aria-label="t('projects.close')" @click="close"><Icon name="x" :size="18" /></button>
         </div>
         <div class="stage">
-          <Shot :project="project" :slide="slides[idx]" :title="title()" />
+          <Shot :project="project" :slide="slides[idx]" :title="title()" :alt="t(`projects.items.${project.id}.alt`)" />
           <span class="badge-dev">
             <Icon :name="slides[idx].device === 'mobile' ? 'smartphone' : 'monitor'" :size="18" />{{ t('devices.' + slides[idx].device) }}
           </span>
         </div>
         <div class="thumbs">
-          <button v-for="(s, i) in slides" :key="i" :class="['thumb', { on: i === idx }]" @click="idx = i">
-            <Shot :project="project" :slide="s" :title="title()" />
+          <button v-for="(s, i) in slides" :key="i" :class="['thumb', { on: i === idx }]" :aria-label="t('projects.image', { n: i + 1 })" :aria-pressed="i === idx" @click="idx = i">
+            <Shot :project="project" :slide="s" :title="title()" alt="" />
           </button>
         </div>
         <h2>{{ title() }}</h2>

@@ -16,10 +16,12 @@ Full Stack developer based in Cotonou, Benin (Vue.js, React, React Native, Node.
 
 ## Compétences
 
-- Frontend et mobile : Vue.js, React.js, React Native, Angular, Progressive Web Apps (PWA)
-- Backend et bases de données : Node.js, Laravel (PHP), Python, MySQL, MongoDB, Socket.IO
-- Outils : Git, GitHub, Vercel
-- Spécialité : traitement IA côté client (Whisper, WebAssembly)
+- Frontend : Vue.js, React.js, Angular, JavaScript (ES6+), HTML5, CSS3, design responsive
+- Backend et bases de données : Node.js, Laravel (PHP), Python, API REST, Socket.IO, MySQL, MongoDB
+- Mobile et outils : React Native, Git, GitHub, Vercel, Render, Netlify
+- IA et web moderne : Whisper côté client (WebAssembly), Progressive Web Apps (PWA), applications hors-ligne
+- Qualité : accessibilité web, SEO, performance web, internationalisation (français / anglais)
+- Langues et savoir-être : français, anglais, autonomie, rigueur, apprentissage continu
 
 ## Profils et contact
 

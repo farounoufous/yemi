@@ -5,15 +5,19 @@
     "skills": "Skills",
     "projects": "Projects",
     "contact": "Contact",
-    "cv": "Download CV"
+    "cv": "Download Resume",
+    "main": "Main navigation",
+    "menu": "Open menu",
+    "menuClose": "Close menu",
+    "lang": "Change language ({code})"
   },
   "hero": {
     "location": "Cotonou, Benin",
-    "title": "Fullstack Dev",
+    "title": "Full-Stack Developer",
     "desc": "Full Stack developer with solid experience designing and building web and mobile applications.",
     "work": "See My Projects",
     "contact": "Contact Me",
-    "cv": "Download CV",
+    "cv": "Download Resume",
     "github": "GitHub",
     "linkedin": "LinkedIn"
   },
@@ -30,45 +34,67 @@
     "p2": "Calm and curious, I also have an entrepreneurial mindset and like to push myself, including by improving my English. To recharge, I listen to music, mostly K-pop, whose creativity inspires me."
   },
   "skills": {
-    "title": "Skills and Expertise",
+    "title": "Skills & Tech Stack",
     "groups": {
       "frontend": "Frontend",
       "backend": "Backend & Databases",
-      "mobile": "Mobile & Tools"
+      "mobile": "Mobile & Tools",
+      "ai": "AI & Modern Web",
+      "quality": "Quality & Best Practices",
+      "soft": "Languages & Soft Skills"
+    },
+    "items": {
+      "responsive": "Responsive design",
+      "restApi": "REST APIs",
+      "offline": "Offline-first apps",
+      "a11y": "Web accessibility",
+      "perf": "Web performance",
+      "i18n": "Internationalization (FR / EN)",
+      "autonomy": "Autonomy",
+      "rigor": "Rigor",
+      "learning": "Continuous learning",
+      "french": "French",
+      "english": "English"
     }
   },
   "projects": {
     "title": "Selected Projects",
     "more": "+{n} more",
     "details": "View Details",
-    "tech": "Technologies",
+    "tech": "Tech Stack",
     "links": "Links",
     "close": "Close",
     "items": {
       "wifidrop": {
         "title": "File Sharing",
-        "desc": "Transfers large files from one device to another over wifi, without using mobile data: a simple alternative to online sharing services."
+        "desc": "Transfers large files from one device to another over wifi, without using mobile data: a simple alternative to online sharing services.",
+        "alt": "Screenshot of the WifiDrop file-sharing web app"
       },
       "subline": {
         "title": "Subtitling Platform",
-        "desc": "100% client-side audio processing with Whisper (WebAssembly), removing any server cost and keeping videos private. Subtitles are generated offline, with .srt and .vtt export."
+        "desc": "100% client-side audio processing with Whisper (WebAssembly), removing any server cost and keeping videos private. Subtitles are generated offline, with .srt and .vtt export.",
+        "alt": "Screenshot of the Subline subtitling platform"
       },
       "modulive": {
         "title": "E-commerce Website",
-        "desc": "Online furniture store built with Vue.js: a responsive interface that works on every screen and guides visitors all the way to checkout."
+        "desc": "Online furniture store built with Vue.js: a responsive interface that works on every screen and guides visitors all the way to checkout.",
+        "alt": "Screenshot of the Modulive online furniture store"
       },
       "codeduel": {
         "title": "Interactive Game",
-        "desc": "Interactive online quiz game: React for a responsive interface, Node.js and MongoDB to manage games and player data."
+        "desc": "Interactive online quiz game: React for a responsive interface, Node.js and MongoDB to manage games and player data.",
+        "alt": "Screenshot of the CodeDuel interactive quiz game"
       },
       "clearway": {
         "title": "Blocked Roads Reporting",
-        "desc": "Citizen PWA, installable on the phone, that lets residents of Benin report and confirm blocked roads so everyone can avoid impassable routes."
+        "desc": "Citizen PWA, installable on the phone, that lets residents of Benin report and confirm blocked roads so everyone can avoid impassable routes.",
+        "alt": "Screenshot of the ClearWay PWA for reporting blocked roads"
       }
     },
     "linkDemo": "Live demo",
     "linkCode": "Source code",
-    "linkVideo": "Presentation video"
+    "linkVideo": "Presentation video",
+    "image": "Image {n}"
   },
   "seo": {
     "title": "FAROU Noufous – Full Stack Developer in Cotonou, Benin",
@@ -91,7 +117,17 @@
     "subjectPh": "What is it about?",
     "message": "Message",
     "messagePh": "Your message...",
-    "send": "Send message"
+    "send": "Send message",
+    "copyEmail": "Copy email",
+    "writeEmail": "Send an email",
+    "copyPhone": "Copy number",
+    "call": "Call",
+    "copiedEmail": "Address copied!",
+    "copiedPhone": "Number copied!",
+    "sending": "Sending…",
+    "sent": "Thank you! Your message has been sent. I will get back to you as soon as possible.",
+    "mailtoNote": "Your email app is opening with the message ready to send. If nothing happens, copy my email with the button above.",
+    "error": "The message could not be sent. Please try again, or copy my email with the button above to write to me directly."
   },
   "footer": {
     "tagline": "Full Stack developer. I turn your ideas into reliable, elegant applications.",
